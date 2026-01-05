@@ -1,0 +1,13 @@
+/* You can add global styles to this file, and also import other style files */
+.btn-black {
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    transition: all 0.3s ease;
+}
+
+.btn-black:hover {
+    background-color: #333;
+    border-color: #333;
+    color: white;
+}
